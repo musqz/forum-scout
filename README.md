@@ -57,3 +57,17 @@ gtk-application-prefer-dark-theme=true
 ```bash
 python forum-scout.py
 ```
+
+## AI assistance
+
+Forum Scout is developed with Claude Code (Anthropic). Most of the code is LLM-generated.
+
+How it is checked:
+
+- I run the app and test the behaviour: searching several forums, cancelling a search, bookmarks, history, date sorting in different locales, last-reply refresh.
+- I read some diffs, not all of them.
+- I trust the LLM for parts I don't verify line by line.
+
+Known weak spot: a forum changing its markup or API can break parsing. Please open an issue if a forum stops returning results.
+
+I am responsible for what is released.
